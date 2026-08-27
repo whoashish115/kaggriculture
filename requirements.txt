@@ -1,0 +1,12 @@
+# kaggle-environments goes in separately with --no-deps, see README
+jsonschema
+requests
+
+# notebook
+numpy
+pandas
+matplotlib
+notebook
+
+# only for uploading from the command line
+kaggle
